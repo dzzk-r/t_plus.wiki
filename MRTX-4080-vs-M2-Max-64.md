@@ -19,7 +19,7 @@ This benchmark compares the performance of speech synthesis using **Mac M2 Max 6
 
 ### **Key Observations**
 - **Model loading time** is similar on both systems, with **4090 slightly faster (11.68s vs 12.13s)**.
-- **Audio generation is nearly fifth as fast on 4090 (5.96s vs 10.49s)**, but the **real-time factor (RTF) is higher (3.49 vs 2.26)**, meaning **M2 Max is closer to real-time processing** in this case.
+- **Audio generation is nearly fifth as fast on 4090 (2.16s vs 10.49s)**, but the **real-time factor (RTF) is higher (3.49 vs 2.26)**, meaning **M2 Max is closer to real-time processing** in this case.
 - **FPS on 4090 is higher (0.17 vs 0.10),** but still below real-time.
 - **4090 uses less memory overall, with lower VRAM usage (1831MB vs N/A for M2 Max).**
 - **GPU utilization remains low (~30-40% on 4090), indicating room for optimization.**
